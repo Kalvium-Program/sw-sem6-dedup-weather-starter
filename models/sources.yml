@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Landed exactly as the sources sent them. dbt never changes these tables.
+    tables:
+      - name: weather_daily
+        description: >
+          One row per weather record received. When NOAA corrects a day, it sends
+          the same obs_date again with a higher revision. All revisions stay in raw.

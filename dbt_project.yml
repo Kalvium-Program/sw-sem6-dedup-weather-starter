@@ -1,0 +1,13 @@
+name: bikes
+version: "1.0.0"
+profile: bikes
+model-paths: ["models"]
+
+models:
+  bikes:
+    staging:
+      +schema: staging
+      +materialized: view
+    analytics:
+      +schema: analytics
+      +materialized: table
